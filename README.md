@@ -26,3 +26,6 @@ Find the file named javatimedate.java.
 Run the program.
 Choose a number from the menu to try each feature.
 Choose 9 when you want to exit.
+
+# Screenshot
+<img width="592" height="642" alt="image" src="https://github.com/user-attachments/assets/d6756329-cbc6-4c4b-82fb-169e95af2c5b" />
